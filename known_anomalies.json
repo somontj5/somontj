@@ -249,7 +249,7 @@
   "apple 7 plus|128": {
     "first_seen": "2026-11-20",
     "ratio": 3.67,
-    "kind": "outlier",
+    "kind": "reviewed",
     "reviewed_at": "2026-12-01"
   },
   "apple x|256": {

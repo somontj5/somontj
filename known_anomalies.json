@@ -31,9 +31,9 @@
   },
   "apple 17 pro max|256": {
     "first_seen": "2026-10-18",
-    "ratio": 9.44,
+    "ratio": 19.14,
     "kind": "reviewed",
-    "reviewed_at": "2026-10-21"
+    "reviewed_at": "2026-12-01"
   },
   "apple 11|128": {
     "first_seen": "2026-10-18",
@@ -249,7 +249,7 @@
   "apple 7 plus|128": {
     "first_seen": "2026-11-20",
     "ratio": 3.67,
-    "kind": "reviewed",
+    "kind": "outlier",
     "reviewed_at": "2026-12-01"
   },
   "apple x|256": {

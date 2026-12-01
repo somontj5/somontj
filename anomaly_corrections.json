@@ -225,6 +225,13 @@
     "reviewed_at": "2026-11-22T05:44:38",
     "source": "gemini-review"
   },
+  "28817256": {
+    "action": "exclude",
+    "group_key": "apple 17 pro max|256",
+    "reason": "В блоке IMEI указана другая модель (SAMSUNG Galaxy S23 Ultra), а в описании указано, что это дубликат (копия).",
+    "reviewed_at": "2026-12-01T10:53:39",
+    "source": "gemini-review"
+  },
   "28848256": {
     "action": "exclude",
     "group_key": "apple xr|256",

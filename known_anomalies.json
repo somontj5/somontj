@@ -267,5 +267,10 @@
     "first_seen": "2026-11-25",
     "ratio": 3.29,
     "kind": "outlier"
+  },
+  "apple se|64": {
+    "first_seen": "2026-12-01",
+    "ratio": 3.3,
+    "kind": "wide"
   }
 }

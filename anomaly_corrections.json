@@ -239,6 +239,13 @@
     "reviewed_at": "2026-10-19T03:37:46",
     "source": "gemini-review"
   },
+  "35918256": {
+    "action": "exclude",
+    "group_key": "apple 18 pro max|256",
+    "reason": "Это копия (дубликат), в блоке IMEI указана модель Apple iPhone XR.",
+    "reviewed_at": "2026-12-01T03:23:14",
+    "source": "gemini-review"
+  },
   "36117512": {
     "action": "exclude",
     "group_key": "apple 17 pro max|512",
@@ -500,6 +507,13 @@
     "group_key": "apple 17 pro max|256",
     "reason": "В заголовке указан iPhone 11 Pro Max, что не соответствует модели группы Apple 17 Pro Max.",
     "reviewed_at": "2026-10-21T08:01:49",
+    "source": "gemini-review"
+  },
+  "93818256": {
+    "action": "exclude",
+    "group_key": "apple 18 pro max|256",
+    "reason": "Это копия (дубликат), в блоке IMEI указана модель Apple iPhone XR.",
+    "reviewed_at": "2026-12-01T03:23:14",
     "source": "gemini-review"
   },
   "98102565": {

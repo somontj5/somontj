@@ -265,12 +265,17 @@
   },
   "samsung a52|128": {
     "first_seen": "2026-11-25",
-    "ratio": 3.29,
+    "ratio": 3.3,
     "kind": "outlier"
   },
   "apple se|64": {
     "first_seen": "2026-12-01",
     "ratio": 3.3,
+    "kind": "wide"
+  },
+  "apple 12 pro max|128": {
+    "first_seen": "2026-12-02",
+    "ratio": 3.11,
     "kind": "wide"
   }
 }

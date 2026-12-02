@@ -1,4 +1,11 @@
 {
+  "01218256": {
+    "action": "exclude",
+    "group_key": "apple 18 pro max|256",
+    "reason": "В блоке IMEI указана модель Apple iPhone XR, в описании указана копия (Тайланди лукс копия)",
+    "reviewed_at": "2026-12-02T18:17:45",
+    "source": "gemini-review"
+  },
   "01717512": {
     "action": "exclude",
     "group_key": "apple 17 pro max|512",
@@ -202,6 +209,13 @@
     "group_key": "apple 17 pro max 1 tb|1024",
     "reason": "Страница не загрузилась, но по цене и контексту аналогичных объявлений это дешевая копия.",
     "reviewed_at": "2026-11-03T17:32:55",
+    "source": "gemini-review"
+  },
+  "21618256": {
+    "action": "exclude",
+    "group_key": "apple 18 pro max|256",
+    "reason": "В блоке IMEI указана модель Apple iPhone XR, в описании указана копия (Тайланди лукс копия)",
+    "reviewed_at": "2026-12-02T18:17:45",
     "source": "gemini-review"
   },
   "21806110": {

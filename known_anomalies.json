@@ -250,7 +250,7 @@
     "first_seen": "2026-11-20",
     "ratio": 3.67,
     "kind": "reviewed",
-    "reviewed_at": "2026-12-02"
+    "reviewed_at": "2026-12-03"
   },
   "apple x|256": {
     "first_seen": "2026-11-21",
@@ -276,6 +276,11 @@
   "apple 12 pro max|128": {
     "first_seen": "2026-12-02",
     "ratio": 3.11,
+    "kind": "wide"
+  },
+  "samsung a51|64": {
+    "first_seen": "2026-12-03",
+    "ratio": 3.22,
     "kind": "wide"
   }
 }

@@ -426,6 +426,13 @@
     "reviewed_at": "2026-11-23T17:54:53",
     "source": "gemini-review"
   },
+  "68618256": {
+    "action": "exclude",
+    "group_key": "apple 18 pro max|256",
+    "reason": "В тексте страницы указано 'Дубликат', цена является приманкой или указана за неоригинальное устройство.",
+    "reviewed_at": "2026-12-06T19:06:53",
+    "source": "gemini-review"
+  },
   "69940171": {
     "action": "exclude",
     "group_key": "apple 17 pro max 1 tb|1024",

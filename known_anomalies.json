@@ -188,9 +188,9 @@
   },
   "apple 18 pro max|256": {
     "first_seen": "2026-10-29",
-    "ratio": 12.0,
+    "ratio": 13.24,
     "kind": "reviewed",
-    "reviewed_at": "2026-12-02"
+    "reviewed_at": "2026-12-06"
   },
   "redmi note 14|128": {
     "first_seen": "2026-10-29",
@@ -249,7 +249,7 @@
   "apple 7 plus|128": {
     "first_seen": "2026-11-20",
     "ratio": 3.67,
-    "kind": "reviewed",
+    "kind": "outlier",
     "reviewed_at": "2026-12-06"
   },
   "apple x|256": {

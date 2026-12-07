@@ -281,6 +281,13 @@
     "reviewed_at": "2026-11-24T20:09:41",
     "source": "gemini-review"
   },
+  "38817128": {
+    "action": "exclude",
+    "group_key": "apple 7 plus|128",
+    "reason": "Лот имеет дефекты: разбитое стекло и неработающий отпечаток пальца (приманка/неликвид).",
+    "reviewed_at": "2026-12-07T17:19:49",
+    "source": "gemini-review"
+  },
   "39311510": {
     "action": "exclude",
     "group_key": "samsung s10|128",

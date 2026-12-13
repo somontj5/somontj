@@ -260,8 +260,8 @@
   },
   "apple xr|256": {
     "first_seen": "2026-11-23",
-    "ratio": 3.2,
-    "kind": "reviewed",
+    "ratio": 3.43,
+    "kind": "outlier",
     "reviewed_at": "2026-11-23"
   },
   "samsung a52|128": {
@@ -288,5 +288,10 @@
     "first_seen": "2026-12-10",
     "ratio": 3.12,
     "kind": "wide"
+  },
+  "samsung s10 plus|256": {
+    "first_seen": "2026-12-13",
+    "ratio": 3.18,
+    "kind": "outlier"
   }
 }

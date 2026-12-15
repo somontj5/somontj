@@ -79,7 +79,8 @@
   "apple 13 pro max|256": {
     "first_seen": "2026-10-18",
     "ratio": 3.5,
-    "kind": "outlier"
+    "kind": "reviewed",
+    "reviewed_at": "2026-12-15"
   },
   "infinix smart 9|128": {
     "first_seen": "2026-10-18",

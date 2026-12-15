@@ -323,6 +323,13 @@
     "reviewed_at": "2026-10-24T15:11:26",
     "source": "gemini-review"
   },
+  "40860100": {
+    "action": "exclude",
+    "group_key": "apple 13 pro max|256",
+    "reason": "Цена значительно выше рыночной (x3.5 от среднего), страница недоступна для верификации, заголовок содержит призыв к звонку, что характерно для приманок.",
+    "reviewed_at": "2026-12-15T16:55:59",
+    "source": "gemini-review"
+  },
   "40918256": {
     "action": "exclude",
     "group_key": "apple 18 pro max|256",

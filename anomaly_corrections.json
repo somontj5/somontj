@@ -253,6 +253,20 @@
     "reviewed_at": "2026-11-23T17:54:53",
     "source": "gemini-review"
   },
+  "31232831": {
+    "action": "exclude",
+    "group_key": "samsung a31|64",
+    "reason": "Страница недоступна (404 ошибка)",
+    "reviewed_at": "2026-12-15T16:16:01",
+    "source": "gemini-review"
+  },
+  "32012331": {
+    "action": "exclude",
+    "group_key": "samsung a31|64",
+    "reason": "Страница недоступна (объявление удалено)",
+    "reviewed_at": "2026-12-15T16:16:01",
+    "source": "gemini-review"
+  },
   "33317512": {
     "action": "exclude",
     "group_key": "apple 17 pro max|512",
@@ -345,6 +359,13 @@
     "price": 4500,
     "reason": "На странице указана актуальная цена 4500 сомони вместо старой 5000 сомони",
     "reviewed_at": "2026-10-19T10:49:43",
+    "source": "gemini-review"
+  },
+  "46295631": {
+    "action": "exclude",
+    "group_key": "samsung a31|64",
+    "reason": "Страница недоступна (404 ошибка)",
+    "reviewed_at": "2026-12-15T16:16:01",
     "source": "gemini-review"
   },
   "46611128": {

@@ -527,6 +527,13 @@
     "reviewed_at": "2026-11-05T14:59:21",
     "source": "gemini-review"
   },
+  "76398256": {
+    "action": "exclude",
+    "group_key": "apple xr|256",
+    "reason": "Блок IMEI указывает на модель Apple iPhone X (A1901), а не XR.",
+    "reviewed_at": "2026-12-16T18:55:32",
+    "source": "gemini-review"
+  },
   "77113128": {
     "group_key": "apple 13 pro max|128",
     "memory_gb": 128,

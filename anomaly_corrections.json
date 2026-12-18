@@ -295,6 +295,13 @@
     "reviewed_at": "2026-11-24T20:09:41",
     "source": "gemini-review"
   },
+  "38029852": {
+    "action": "exclude",
+    "group_key": "samsung a52|128",
+    "reason": "Цена 500 TJS значительно ниже рыночной для данной модели, вероятно, приманка или неисправный аппарат.",
+    "reviewed_at": "2026-12-18T19:45:17",
+    "source": "gemini-review"
+  },
   "38817128": {
     "action": "exclude",
     "group_key": "apple 7 plus|128",

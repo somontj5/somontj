@@ -269,7 +269,8 @@
   "samsung a52|128": {
     "first_seen": "2026-11-25",
     "ratio": 3.3,
-    "kind": "outlier"
+    "kind": "reviewed",
+    "reviewed_at": "2026-12-18"
   },
   "apple se|64": {
     "first_seen": "2026-12-01",

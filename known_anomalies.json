@@ -91,8 +91,8 @@
   "apple 15 pro max|256": {
     "first_seen": "2026-10-18",
     "ratio": 3.26,
-    "kind": "outlier",
-    "reviewed_at": "2026-10-21"
+    "kind": "reviewed",
+    "reviewed_at": "2026-12-18"
   },
   "apple 13|128": {
     "first_seen": "2026-10-18",

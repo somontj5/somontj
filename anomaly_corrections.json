@@ -426,6 +426,13 @@
     "reviewed_at": "2026-10-28T06:54:59",
     "source": "gemini-review"
   },
+  "57559128": {
+    "action": "exclude",
+    "group_key": "infinix smart 9|128",
+    "reason": "Страница возвращает 404 ошибку",
+    "reviewed_at": "2026-12-18T08:10:06",
+    "source": "gemini-review"
+  },
   "58718256": {
     "action": "exclude",
     "group_key": "apple 18 pro max|256",
@@ -482,6 +489,13 @@
     "price": 1000,
     "reason": "В блоке IMEI указана модель APPLE iPhone 14 Pro (A2892).",
     "reviewed_at": "2026-10-21T12:43:08",
+    "source": "gemini-review"
+  },
+  "73258969": {
+    "action": "exclude",
+    "group_key": "infinix smart 9|128",
+    "reason": "Страница возвращает 404 ошибку",
+    "reviewed_at": "2026-12-18T08:10:06",
     "source": "gemini-review"
   },
   "73511128": {

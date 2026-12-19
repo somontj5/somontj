@@ -295,6 +295,12 @@
   "samsung s10 plus|256": {
     "first_seen": "2026-12-13",
     "ratio": 3.18,
+    "kind": "outlier",
+    "reviewed_at": "2026-12-19"
+  },
+  "apple 15 pro max|?": {
+    "first_seen": "2026-12-19",
+    "ratio": 10.67,
     "kind": "reviewed",
     "reviewed_at": "2026-12-19"
   }

@@ -98,6 +98,13 @@
     "reviewed_at": "2026-10-21T22:17:38",
     "source": "gemini-review"
   },
+  "14754151": {
+    "action": "exclude",
+    "group_key": "apple 15 pro max|?",
+    "reason": "В тексте указано 'Дубликат' и 'Истехсоли Тайланд', IMEI в черном списке, цена занижена",
+    "reviewed_at": "2026-12-19T21:58:51",
+    "source": "gemini-review"
+  },
   "15101675": {
     "action": "exclude",
     "group_key": "apple 12|64",
@@ -251,6 +258,13 @@
     "group_key": "samsung s10|256",
     "reason": "цена 350 сомони и текст 'Растамошкаш шудаги' указывает на стоимость услуги растаможки или уловку",
     "reviewed_at": "2026-11-22T05:44:38",
+    "source": "gemini-review"
+  },
+  "27676151": {
+    "action": "exclude",
+    "group_key": "apple 15 pro max|?",
+    "reason": "Аномально низкая цена для оригинального iPhone 15 Pro Max, копия/приманка",
+    "reviewed_at": "2026-12-19T21:58:51",
     "source": "gemini-review"
   },
   "28817256": {
@@ -605,6 +619,13 @@
     "price": 499,
     "reason": "В заголовке и тексте указан Apple iPhone 7 plus",
     "reviewed_at": "2026-11-25T19:06:30",
+    "source": "gemini-review"
+  },
+  "92066151": {
+    "action": "exclude",
+    "group_key": "apple 15 pro max|?",
+    "reason": "Аномально низкая цена, аналогичная другим поддельным лотам в группе",
+    "reviewed_at": "2026-12-19T21:58:51",
     "source": "gemini-review"
   },
   "93311128": {

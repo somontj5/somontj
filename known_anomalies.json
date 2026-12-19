@@ -295,6 +295,7 @@
   "samsung s10 plus|256": {
     "first_seen": "2026-12-13",
     "ratio": 3.18,
-    "kind": "outlier"
+    "kind": "reviewed",
+    "reviewed_at": "2026-12-19"
   }
 }

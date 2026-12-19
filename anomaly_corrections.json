@@ -172,6 +172,15 @@
     "reviewed_at": "2026-11-05T13:22:15",
     "source": "gemini-review"
   },
+  "17454630": {
+    "group_key": "samsung s10 plus|256",
+    "memory_gb": 256,
+    "model_key": "samsung s10 5g",
+    "price": 1400,
+    "reason": "В блоке IMEI указана модель SAMSUNG Galaxy S10 5G (SM-G977N)",
+    "reviewed_at": "2026-12-19T21:49:15",
+    "source": "gemini-review"
+  },
   "17460723": {
     "action": "exclude",
     "group_key": "samsung a32|128",

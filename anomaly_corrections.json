@@ -394,6 +394,15 @@
     "reviewed_at": "2026-10-19T08:37:50",
     "source": "gemini-review"
   },
+  "44310256": {
+    "group_key": "samsung s10 plus|256",
+    "memory_gb": 256,
+    "model_key": "samsung s10 5g",
+    "price": 1100,
+    "reason": "В блоке IMEI указана модель SAMSUNG Galaxy S10 5G SD855 (SM-G977N)",
+    "reviewed_at": "2026-12-20T00:16:41",
+    "source": "gemini-review"
+  },
   "45715256": {
     "group_key": "apple 15 pro max|256",
     "memory_gb": 256,

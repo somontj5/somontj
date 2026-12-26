@@ -304,5 +304,10 @@
     "ratio": 10.67,
     "kind": "reviewed",
     "reviewed_at": "2026-12-19"
+  },
+  "samsung a11|32": {
+    "first_seen": "2026-12-26",
+    "ratio": 3.0,
+    "kind": "outlier"
   }
 }

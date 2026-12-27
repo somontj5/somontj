@@ -246,6 +246,13 @@
     "reviewed_at": "2026-11-03T17:32:55",
     "source": "gemini-review"
   },
+  "19918256": {
+    "action": "exclude",
+    "group_key": "apple 18 pro|256",
+    "reason": "В блоке IMEI указана модель Apple iPhone XR, а в заголовке и описании указано, что это копия.",
+    "reviewed_at": "2026-12-27T20:31:31",
+    "source": "gemini-review"
+  },
   "21618256": {
     "action": "exclude",
     "group_key": "apple 18 pro max|256",
@@ -391,6 +398,13 @@
     "group_key": "apple xs|64",
     "reason": "Приманка/неликвид: продавец указывает 'срочно', 'номер не работает', цена экстремально низкая для модели.",
     "reviewed_at": "2026-10-29T15:18:34",
+    "source": "gemini-review"
+  },
+  "42418256": {
+    "action": "exclude",
+    "group_key": "apple 18 pro|256",
+    "reason": "Страница объявления возвращает ошибку 404.",
+    "reviewed_at": "2026-12-27T20:31:31",
     "source": "gemini-review"
   },
   "43418256": {

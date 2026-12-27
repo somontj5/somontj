@@ -164,7 +164,7 @@
   "honor x9d|256": {
     "first_seen": "2026-10-25",
     "ratio": 3.08,
-    "kind": "reviewed",
+    "kind": "outlier",
     "reviewed_at": "2026-12-27"
   },
   "samsung a10|32": {
@@ -309,5 +309,11 @@
     "first_seen": "2026-12-26",
     "ratio": 3.0,
     "kind": "outlier"
+  },
+  "apple 13|256": {
+    "first_seen": "2026-12-27",
+    "ratio": 6.8,
+    "kind": "reviewed",
+    "reviewed_at": "2026-12-27"
   }
 }

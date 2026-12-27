@@ -621,6 +621,15 @@
     "reviewed_at": "2026-10-21T10:11:26",
     "source": "gemini-review"
   },
+  "82113256": {
+    "group_key": "apple 13|256",
+    "memory_gb": 256,
+    "model_key": "apple x",
+    "price": 500,
+    "reason": "В блоке IMEI указана модель Apple iPhone X (A1865)",
+    "reviewed_at": "2026-12-27T08:34:20",
+    "source": "gemini-review"
+  },
   "83192171": {
     "action": "exclude",
     "group_key": "apple 17 pro max 1 tb|1024",

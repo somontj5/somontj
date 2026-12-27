@@ -288,6 +288,15 @@
     "reviewed_at": "2026-12-19T21:58:51",
     "source": "gemini-review"
   },
+  "27812128": {
+    "group_key": "apple 12 pro|128",
+    "memory_gb": 128,
+    "model_key": "apple 13 pro max",
+    "price": 1499,
+    "reason": "В блоке IMEI указана модель APPLE IPHONE 13 PRO MAX",
+    "reviewed_at": "2026-12-27T23:39:39",
+    "source": "gemini-review"
+  },
   "28817256": {
     "action": "exclude",
     "group_key": "apple 17 pro max|256",
@@ -491,6 +500,15 @@
     "reviewed_at": "2026-11-25T00:10:50",
     "source": "gemini-review"
   },
+  "55412128": {
+    "group_key": "apple 12 pro|128",
+    "memory_gb": 128,
+    "model_key": "tecno camon 30s",
+    "price": 1500,
+    "reason": "В блоке IMEI указана модель TECNO Camon 30S",
+    "reviewed_at": "2026-12-27T23:39:39",
+    "source": "gemini-review"
+  },
   "56416512": {
     "action": "exclude",
     "group_key": "apple 16 pro max|512",
@@ -649,6 +667,15 @@
     "group_key": "apple 17 pro max 1 tb|1024",
     "reason": "В блоке IMEI указана модель SAMSUNG Galaxy A17 5G, что говорит о подделке или переклеенном IMEI.",
     "reviewed_at": "2026-11-03T17:32:55",
+    "source": "gemini-review"
+  },
+  "85912128": {
+    "group_key": "apple 12 pro|128",
+    "memory_gb": 128,
+    "model_key": "xiaomi redmi 13c",
+    "price": 650,
+    "reason": "В блоке IMEI указана модель REDMI 13C",
+    "reviewed_at": "2026-12-27T23:39:39",
     "source": "gemini-review"
   },
   "89105256": {

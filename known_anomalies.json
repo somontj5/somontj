@@ -326,6 +326,12 @@
   "samsung s9 plus|256": {
     "first_seen": "2026-12-28",
     "ratio": 3.24,
+    "kind": "outlier",
+    "reviewed_at": "2027-01-01"
+  },
+  "samsung s20|128": {
+    "first_seen": "2027-01-01",
+    "ratio": 4.18,
     "kind": "reviewed",
     "reviewed_at": "2027-01-01"
   }
